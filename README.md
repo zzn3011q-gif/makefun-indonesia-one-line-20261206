@@ -1,7 +1,8 @@
 # Indonesia in One Line
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d)
-[Indonesia in One Line — make.fun](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![make.fun · u-rainaaprilia-indonesia-in-one-line-13ce195d](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/zzn3011q-gif/makefun-indonesia-one-line-20261206/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/zzn3011q-gif/makefun-indonesia-one-line-20261206/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-indonesia-in-one-line-13ce195d)
 Built for [make.fun](https://make.fun) — one line, one sunrise, a thousand stories.
 
 ## Entry
